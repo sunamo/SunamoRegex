@@ -32,7 +32,7 @@ public static class RegexHelper
     /// <summary>
     /// Gets or sets the br tag case insensitive regex.
     /// </summary>
-    public static Regex BrTagCaseInsensitiveRegex { get; set; } = new(@"<br\s*/?>");
+    public static Regex BrTagCaseInsensitiveRegex { get; set; } = new(@"<br\s*/?>", RegexOptions.IgnoreCase);
 
     /// <summary>
     /// Gets or sets the uri regex.

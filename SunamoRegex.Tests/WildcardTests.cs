@@ -1,4 +1,3 @@
-using SunamoStringSplit;
 
 /// <summary>
 /// Tests for <see cref="Wildcard"/> pattern matching functionality.
@@ -16,9 +15,6 @@ public class WildcardTests
 
         var wildcardRegex = Wildcard.CreateInstance(wildcardPattern);
 
-        var regexPattern = Wildcard.WildcardToRegex(wildcardPattern);
-        var matchCollection = SHSplit.SplitAndReturnRegexMatches(input, new System.Text.RegularExpressions.Regex(regexPattern));
-
         Assert.Matches(wildcardRegex, input);
     }
 
@@ -32,9 +28,6 @@ public class WildcardTests
         var wildcardPattern = @"<M C=""*"">";
 
         var wildcardRegex = Wildcard.CreateInstance(wildcardPattern);
-
-        var regexPattern = Wildcard.WildcardToRegex(wildcardPattern);
-        var matchCollection = SHSplit.SplitAndReturnRegexMatches(input, new System.Text.RegularExpressions.Regex(regexPattern));
 
         Assert.Matches(wildcardRegex, input);
     }
